@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brewstone Café — Premium Coffee & Dining</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cafe.css" />
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#gallery" onclick="closeMobile()">Gallery</a>
+  <a href="#reservations" onclick="closeMobile()">Reserve</a>
+  <a href="#reviews" onclick="closeMobile()">Reviews</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">Brew<span>stone</span></a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reservations">Reserve</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#reservations" class="nav-cta">Book a Table</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-circle"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Est. 2010 · Chennai</div>
+    <h1 class="hero-h1">
+      Where Every Sip<br>Tells a <em>Story</em>
+    </h1>
+    <p class="hero-p">
+      Award-winning coffee roasts, handcrafted cuisine, and an atmosphere that turns moments into memories. Welcome to Brewstone Café.
+    </p>
+    <div class="hero-btns">
+      <a href="#reservations" class="btn-primary">Reserve a Table</a>
+      <a href="#about" class="btn-outline">Discover More</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num">14+</div>
+      <div class="stat-label">Years</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">50K+</div>
+      <div class="stat-label">Happy Guests</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">4.9★</div>
+      <div class="stat-label">Rating</div>
+    </div>
+  </div>
+  <div class="scroll-indicator">Scroll</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual reveal">
+      <div class="about-img-main">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80" alt="Brewstone café interior" loading="lazy" />
+      </div>
+      <div class="about-img-accent">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=80" alt="Coffee craft" loading="lazy" />
+      </div>
+      <div class="about-since">
+        <span class="about-since-year">2010</span>
+        <span class="about-since-label">Since</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <div class="section-header">
+        <div class="section-eyebrow">Our Story</div>
+        <h2 class="section-title">Crafted with<br><em>Passion</em>, Served with Pride</h2>
+      </div>
+      <p class="about-body">
+        Born from a deep love of coffee culture and culinary art, Brewstone began as a small corner roastery in Chennai. Over fourteen years, we've grown into a beloved destination — but our soul remains unchanged.
+      </p>
+      <p class="about-body">
+        Every bean is ethically sourced, every dish is crafted from seasonal ingredients, and every guest is treated like family. That's not a slogan — it's how we open our doors every single day.
+      </p>
+      <div class="about-features">
+        <div class="about-feature">
+          <div class="about-feature-icon">🌱</div>
+          <div class="about-feature-text">
+            <h4>Ethically Sourced</h4>
+            <p>Direct-trade beans from 8 countries</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">👨‍🍳</div>
+          <div class="about-feature-text">
+            <h4>Expert Baristas</h4>
+            <p>Trained at world-class academies</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">🏆</div>
+          <div class="about-feature-text">
+            <h4>Award Winning</h4>
+            <p>Best Café — Chennai 2022–2024</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-feature-icon">🌿</div>
+          <div class="about-feature-text">
+            <h4>Sustainable</h4>
+            <p>Zero-waste kitchen since 2021</p>
+          </div>
+        </div>
+      </div>
+      <a href="#services" class="btn-primary" style="display:inline-block;">Explore Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">What We Offer</div>
+    <h2 class="section-title" style="color:var(--white)">Premium <em>Experiences</em><br>For Every Occasion</h2>
+    <p class="section-sub">From your morning ritual to a milestone celebration — we have a service crafted just for you.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-card-num">01</div>
+      <div class="service-icon">☕</div>
+      <h3 class="service-title">Artisan Coffee Bar</h3>
+      <p class="service-desc">Explore over 40 signature espresso drinks, single-origin pour-overs, cold brews, and seasonal specials crafted by our master baristas.</p>
+      <span class="service-tag">Signature Offering</span>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card-num">02</div>
+      <div class="service-icon">🍽️</div>
+      <h3 class="service-title">All-Day Dining</h3>
+      <p class="service-desc">From gourmet breakfast plates and hearty lunch boards to intimate candlelit dinners — our kitchen serves comfort and elegance in equal measure.</p>
+      <span class="service-tag">Daily 7AM–11PM</span>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card-num">03</div>
+      <div class="service-icon">🎂</div>
+      <h3 class="service-title">Private Events</h3>
+      <p class="service-desc">Host birthdays, anniversaries, corporate luncheons, or proposal dinners in our exclusive private dining room for up to 40 guests.</p>
+      <span class="service-tag">By Reservation</span>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card-num">04</div>
+      <div class="service-icon">🧁</div>
+      <h3 class="service-title">Patisserie & Bakery</h3>
+      <p class="service-desc">In-house pastry chefs bake fresh every morning — from buttery croissants and sourdough loaves to decadent cakes and seasonal tarts.</p>
+      <span class="service-tag">Baked Daily</span>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card-num">05</div>
+      <div class="service-icon">📦</div>
+      <h3 class="service-title">Corporate Catering</h3>
+      <p class="service-desc">Elevate your meetings and office events with our curated catering packages — customizable menus, prompt delivery, impeccable presentation.</p>
+      <span class="service-tag">Custom Packages</span>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-card-num">06</div>
+      <div class="service-icon">🎓</div>
+      <h3 class="service-title">Brewing Masterclasses</h3>
+      <p class="service-desc">Join our weekend workshops to learn latte art, home espresso techniques, and cupping sessions guided by our head roaster.</p>
+      <span class="service-tag">Weekends Only</span>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Visual Story</div>
+    <h2 class="section-title">Inside <em>Brewstone</em></h2>
+    <p class="section-sub">A glimpse into our world — where atmosphere, craft, and community converge.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800&q=80" alt="Café interior" loading="lazy" />
+      <div class="gallery-overlay"><span>Interior</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1534040385115-33dcb3acba5b?w=600&q=80" alt="Latte art" loading="lazy" />
+      <div class="gallery-overlay"><span>Latte Art</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80" alt="Pastries" loading="lazy" />
+      <div class="gallery-overlay"><span>Patisserie</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=500&q=80" alt="Gourmet food" loading="lazy" />
+      <div class="gallery-overlay"><span>Cuisine</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600&q=80" alt="Coffee beans" loading="lazy" />
+      <div class="gallery-overlay"><span>Origin Beans</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATIONS -->
+<section id="reservations">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Reserve Your Experience</div>
+    <h2 class="section-title" style="color:var(--white)">Book a <em>Table</em></h2>
+    <p class="section-sub">Secure your spot at Brewstone — we'll take care of every detail from there.</p>
+  </div>
+  <div class="reservation-wrapper">
+    <div class="res-form-card reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" id="fname" placeholder="James" />
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" id="lname" placeholder="Anderson" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="hello@example.com" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="phone" placeholder="+91 98765 43210" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" id="resDate" />
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <select id="resTime">
+            <option value="">Select a time</option>
+            <option>07:00 AM – Breakfast</option>
+            <option>12:00 PM – Lunch</option>
+            <option>03:00 PM – Afternoon Tea</option>
+            <option>07:00 PM – Dinner</option>
+            <option>09:00 PM – Late Dinner</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Number of Guests</label>
+          <select id="guests">
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3–4 Guests</option>
+            <option>5–6 Guests</option>
+            <option>7+ Guests (Private Event)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Occasion</label>
+          <select id="occasion">
+            <option>Casual Dining</option>
+            <option>Birthday Celebration</option>
+            <option>Anniversary</option>
+            <option>Corporate Lunch</option>
+            <option>Proposal</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group" style="margin-bottom:0">
+        <label>Special Requests</label>
+        <textarea id="notes" placeholder="Dietary requirements, seating preferences, floral arrangements…"></textarea>
+      </div>
+      <div class="form-submit">
+        <button onclick="submitReservation()">Confirm Reservation</button>
+      </div>
+    </div>
+    <div class="res-info">
+      <div class="res-info-item">
+        <div class="res-info-icon">📍</div>
+        <div class="res-info-label">Location</div>
+        <div class="res-info-val">Anna Nagar, Chennai</div>
+      </div>
+      <div class="res-info-item">
+        <div class="res-info-icon">🕐</div>
+        <div class="res-info-label">Hours</div>
+        <div class="res-info-val">7 AM – 11 PM Daily</div>
+      </div>
+      <div class="res-info-item">
+        <div class="res-info-icon">📞</div>
+        <div class="res-info-label">Phone</div>
+        <div class="res-info-val">+91 44 2345 6789</div>
+      </div>
+      <div class="res-info-item">
+        <div class="res-info-icon">✉️</div>
+        <div class="res-info-label">Email</div>
+        <div class="res-info-val">hello@brewstone.in</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-header reveal">
+    <div class="section-eyebrow">Guest Words</div>
+    <h2 class="section-title">Voices That <em>Inspire</em> Us</h2>
+    <p class="section-sub">Real stories from real guests — the reason we pour our hearts into every cup.</p>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <span class="review-quote">"</span>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Brewstone isn't just a café — it's an experience. The pour-over selection is extraordinary, and the ambience feels like a warm embrace. My absolute favourite spot in Chennai.</p>
+      <div class="review-platform">Google</div>
+      <div class="review-author">
+        <div class="review-avatar">P</div>
+        <div>
+          <div class="review-name">Priya Krishnan</div>
+          <div class="review-role">Food Blogger · Chennai</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <span class="review-quote">"</span>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">We held our team's annual lunch here and every single person was blown away. The private dining setup was flawless and the food was genuinely restaurant-quality at its finest.</p>
+      <div class="review-platform">Zomato</div>
+      <div class="review-author">
+        <div class="review-avatar">R</div>
+        <div>
+          <div class="review-name">Rahul Nair</div>
+          <div class="review-role">Tech Lead · Infosys</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <span class="review-quote">"</span>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">The latte art workshop changed how I think about coffee entirely. Our instructor was patient, knowledgeable, and genuinely passionate. I've booked three more sessions since!</p>
+      <div class="review-platform">Instagram</div>
+      <div class="review-author">
+        <div class="review-avatar">A</div>
+        <div>
+          <div class="review-name">Aishwarya Devi</div>
+          <div class="review-role">Interior Designer</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <span class="review-quote">"</span>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Proposed to my girlfriend here last month — the team secretly arranged flowers and a personalised menu. She said yes, and we're coming back for our anniversary dinner. Thank you, Brewstone!</p>
+      <div class="review-platform">Google</div>
+      <div class="review-author">
+        <div class="review-avatar">K</div>
+        <div>
+          <div class="review-name">Karthik Subramanian</div>
+          <div class="review-role">Software Engineer</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <span class="review-quote">"</span>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">The croissants here are better than anything I've had in Paris — and I mean that seriously. The pastry chef deserves every award. The hazelnut latte is non-negotiable for me now.</p>
+      <div class="review-platform">TripAdvisor</div>
+      <div class="review-author">
+        <div class="review-avatar">M</div>
+        <div>
+          <div class="review-name">Meera Iyer</div>
+          <div class="review-role">Travel Writer</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card reveal">
+      <span class="review-quote">"</span>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">Our team catering order arrived perfectly on time with gorgeous packaging. Every dish was fresh and flavourful. I've been telling every colleague about Brewstone since — absolutely world-class.</p>
+      <div class="review-platform">LinkedIn</div>
+      <div class="review-author">
+        <div class="review-avatar">S</div>
+        <div>
+          <div class="review-name">Suresh Balaji</div>
+          <div class="review-role">Operations Manager</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo">Brew<span>stone</span></a>
+      <p>Where exceptional coffee meets extraordinary cuisine. An award-winning café experience in the heart of Chennai since 2010.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservations">Reservations</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Artisan Coffee</a></li>
+        <li><a href="#services">All-Day Dining</a></li>
+        <li><a href="#services">Private Events</a></li>
+        <li><a href="#services">Patisserie</a></li>
+        <li><a href="#services">Catering</a></li>
+        <li><a href="#services">Masterclasses</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">📍 Anna Nagar, Chennai</a></li>
+        <li><a href="#">📞 +91 44 2345 6789</a></li>
+        <li><a href="#">✉️ hello@brewstone.in</a></li>
+        <li><a href="#">🕐 7 AM – 11 PM Daily</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Brewstone Café. All rights reserved.</p>
+    <p>Crafted with ☕ in Chennai</p>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✓ Reservation confirmed! We'll contact you shortly.</div>
+<script src="cafe.js"></script>
+</body>
+</html>
